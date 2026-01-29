@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunkveebiteenused"]=self["webpackChunkveebiteenused"]||[]).push([[987],{2987:function(e,n,t){t.r(n),t.d(n,{default:function(){return d}});var u=t(6768);const r={class:"projects"};function s(e,n){return(0,u.uX)(),(0,u.CE)("div",r)}var c=t(1241);const a={},i=(0,c.A)(a,[["render",s]]);var d=i}}]);
+//# sourceMappingURL=987.44309770.js.map
